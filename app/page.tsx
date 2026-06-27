@@ -1,7 +1,6 @@
 'use client'
 
-import Footer from "@/components/Footer";
-import OverlayHeader from "@/components/OverlayHeader";
+
 import dynamic from "next/dynamic";
 
 const Scene = dynamic(() => import("@/components/Scene"), {
@@ -56,20 +55,9 @@ const MOCK_IMAGES = [
 export default function Home() {
   return (
     <main>
-      <div
-      style={{
-        position: "fixed",
-        inset: 0,
-        zIndex: 50,
-        pointerEvents: "none",
-      }}
-    >
-      <OverlayHeader />
-    </div>
       <div className="h-screen bg-black text-white">
         <Scene avatars={MOCK_IMAGES} />
       </div>
-      <Footer />
     </main>
   );
 }

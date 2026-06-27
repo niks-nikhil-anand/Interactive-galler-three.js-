@@ -125,18 +125,7 @@ export default function Scene({ avatars }: GallerySceneProps) {
           galleryRef={galleryRef}
         />
       </Canvas>
-      <Leva hidden={levaHidden} theme={LEVA_THEME} />
-      <PresetSelector
-        active={preset}
-        onChange={setPreset}
-        shapeVisible={shapeVisible}
-        onToggleShape={toggleShape}
-        levaHidden={levaHidden}
-        onToggleLeva={toggleLeva}
-        debugMode={debugMode}
-        onDebugChange={handleDebugChange}
-        onAtlasDownload={handleAtlasDownload}
-      />
+      <Leva hidden={true} theme={LEVA_THEME} />
     </div>
   );
 }

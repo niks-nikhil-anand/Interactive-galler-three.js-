@@ -22,7 +22,7 @@ const Footer =() => (
     {/* <span>&reg;</span> */}
 
 </div>
-  <span className="hidden sm:inline">SHOWCASE IMAGES — v2</span>
+  <span className="hidden sm:inline">RUBENIUS GALLEY</span>
   <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
     {socialLinks.map(({ icon: Icon, href, label }) => (
       <Link
