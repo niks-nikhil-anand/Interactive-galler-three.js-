@@ -89,7 +89,7 @@ function SceneContent({
 }
 
 export default function Scene({ avatars }: GallerySceneProps) {
-  const [preset, setPreset] = useState("greenScifi");
+  const [preset, setPreset] = useState("default");
   const [shapeVisible, setShapeVisible] = useState(true);
   const [levaHidden, setLevaHidden] = useState(true);
   const [debugMode, setDebugMode] = useState("none");
